@@ -146,3 +146,19 @@ dmypy.json
 *.csv
 *.zip
 *model*
+
+# IDE
+.idea/
+
+
+# Separate projects with their own repos
+RAGProject/
+TinyStoriesLM/
+abhinavramalingam.github.io/
+SELLMA/
+GuardGRC/
+irisAirflow/
+Classification_XRays/
+Go/
+Python/
+GithubActions_CICD/
